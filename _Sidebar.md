@@ -1,3 +1,4 @@
 [Welcome](https://github.com/ramboxeu/discordcmd/wiki)  
-[Commands list](Command_list.md)  
-[Creating custom commands](Custom_commands.md)  
+### Power of commands
+[Commands list](https://github.com/ramboxeu/discordcmd/wiki/Command-List)  
+[Creating custom commands](https://github.com/ramboxeu/discordcmd/wiki/Custom-Commnads)  
